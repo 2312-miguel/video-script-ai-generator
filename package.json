@@ -1,0 +1,37 @@
+{
+  "name": "haystack-retriever",
+  "version": "2.0.0",
+  "description": "Sistema RAG avanzado para generar guiones de video optimizados por categoría",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "help": "node index.js --help",
+    "test:news": "node index.js \"Últimas noticias de tecnología\" noticias",
+    "test:educational": "node index.js \"Cómo funciona la inteligencia artificial\" educativo",
+    "test:entertainment": "node index.js \"Curiosidades sobre el espacio\" entretenimiento",
+    "test:tech": "node index.js \"Nuevas características del iPhone\" tecnologia",
+    "test:health": "node index.js \"Beneficios de la meditación\" salud",
+    "test:economy": "node index.js \"Precio del Bitcoin hoy\" economia",
+    "test:lifestyle": "node index.js \"Consejos de productividad\" lifestyle",
+    "test:sports": "node index.js \"Resultados de la Champions\" deportes"
+  },
+  "keywords": [
+    "rag",
+    "ai",
+    "video",
+    "script",
+    "generator",
+    "ollama",
+    "web-scraping",
+    "text-to-speech",
+    "content-creation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cheerio": "^1.1.2",
+    "ollama": "^0.5.18"
+  }
+}
